@@ -71,7 +71,3 @@ When prompted, enter a question related to the documents in `texts/`.
 - Store source filenames and chunk metadata with each vector.
 - Add support for PDF and Markdown documents.
 - Add citations that identify which document passages were used.
-
-## License
-
-Add a license here if you plan to share or reuse this project.
