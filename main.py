@@ -8,7 +8,7 @@ client = genai.Client() # Takes the api key
 
 text_folder = Path(__file__).resolve().parent # To include a specific folder type " / *directory_name* at the last"
 
-# Creating a data base that stores all the .txt files
+# Creating a data base called chunks that stores all the .txt files
 
 chunks = [
     file.read_text(encoding= "utf-8")
@@ -26,7 +26,7 @@ def embed(text: str, task_type: str) -> np.ndarray:
     
     return np.array(result.embeddings[0].values, dtype=np.float32)
 
-# Creating a vector sace to store the embeded files
+# Creating a vector space to store the embeded files
 
 document_vectors = np.vstack([
     embed(chunck,"RETRIEVAL_DOCUMENT") for chunck in chunks
