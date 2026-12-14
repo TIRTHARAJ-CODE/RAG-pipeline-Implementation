@@ -12,7 +12,7 @@ text_folder = Path(__file__).resolve().parent # To include a specific folder typ
 
 chunks = [
     file.read_text(encoding= "utf-8")
-    for file in text_folder.glob("*.txt") # Cnage glob to rglob if the text files are in a subfolder
+    for file in text_folder.glob("*.txt") # Change glob to rglob if the text files are in a subfolder
 ]
 
 # Embedding a given document: str and returning a numpy array with the emebeded file and the type of the file
